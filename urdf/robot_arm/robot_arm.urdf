@@ -1,0 +1,149 @@
+<?xml version="1.0"?>
+<!-- Exported 2026-12-24 from Fusion: RobotArm_Claude/Assemblies/Gesamtarm v11, upright zero pose.
+     Meshes are in metres, each in its own link frame. Cables and gearbox internals are left out.
+     No collision shapes; velocity is a placeholder.
+     Masses added 2026-12-27: volumes from the same assembly, printed parts as solid PETG-CF
+     (1.27 g/cm3), pins and bearings as steel, motors, planetary gearboxes, boards and fans with
+     their listed weights. Cables are not included. Weigh a link and correct its mass here.
+     Effort: 1:10 motor torque, MG17-G50 rating, J3-J6 from joint_build_sheet.md. -->
+<robot name="robot_arm_v2">
+  <material name="printed_shell"><color rgba="0.839 0.859 0.886 1"/></material>
+  <material name="c_555759"><color rgba="0.333 0.341 0.349 1"/></material>
+  <material name="c_d1d1d1"><color rgba="0.820 0.820 0.820 1"/></material>
+  <material name="c_bdc6cc"><color rgba="0.741 0.776 0.800 1"/></material>
+  <material name="c_191919"><color rgba="0.098 0.098 0.098 1"/></material>
+  <material name="c_449648"><color rgba="0.267 0.588 0.282 1"/></material>
+  <material name="c_f5f5f6"><color rgba="0.961 0.961 0.965 1"/></material>
+  <material name="c_e8ad23"><color rgba="0.910 0.678 0.137 1"/></material>
+  <material name="c_343434"><color rgba="0.204 0.204 0.204 1"/></material>
+  <material name="c_cbcbcb"><color rgba="0.796 0.796 0.796 1"/></material>
+  <material name="c_272727"><color rgba="0.153 0.153 0.153 1"/></material>
+  <material name="c_2c2c2c"><color rgba="0.173 0.173 0.173 1"/></material>
+  <material name="c_898989"><color rgba="0.537 0.537 0.537 1"/></material>
+  <material name="c_b3b3b3"><color rgba="0.702 0.702 0.702 1"/></material>
+  <material name="c_c43527"><color rgba="0.769 0.208 0.153 1"/></material>
+  <material name="c_303b96"><color rgba="0.188 0.231 0.588 1"/></material>
+  <link name="base_link">
+    <inertial><origin xyz="0.0006 0.0001 0.0472"/><mass value="1.563"/>
+      <inertia ixx="3.286e-03" ixy="2.128e-06" ixz="-4.244e-06" iyy="3.365e-03" iyz="3.804e-06" izz="3.679e-03"/></inertial>
+    <visual><geometry><mesh filename="meshes/base_link_0.stl"/></geometry><material name="printed_shell"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_1.stl"/></geometry><material name="c_555759"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_2.stl"/></geometry><material name="c_d1d1d1"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_3.stl"/></geometry><material name="c_bdc6cc"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_4.stl"/></geometry><material name="c_f5f5f6"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_5.stl"/></geometry><material name="c_191919"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_6.stl"/></geometry><material name="c_cbcbcb"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_7.stl"/></geometry><material name="c_272727"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_8.stl"/></geometry><material name="c_2c2c2c"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_9.stl"/></geometry><material name="c_898989"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_10.stl"/></geometry><material name="c_e8ad23"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_11.stl"/></geometry><material name="c_191919"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_12.stl"/></geometry><material name="c_449648"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_13.stl"/></geometry><material name="c_f5f5f6"/></visual>
+    <visual><geometry><mesh filename="meshes/base_link_14.stl"/></geometry><material name="c_343434"/></visual>
+  </link>
+  <link name="link_1">
+    <inertial><origin xyz="0.0403 0.0000 0.1513"/><mass value="1.320"/>
+      <inertia ixx="1.469e-03" ixy="-5.642e-07" ixz="-7.302e-04" iyy="3.904e-03" iyz="1.223e-06" izz="3.553e-03"/></inertial>
+    <visual><geometry><mesh filename="meshes/link_1_0.stl"/></geometry><material name="printed_shell"/></visual>
+    <visual><geometry><mesh filename="meshes/link_1_1.stl"/></geometry><material name="c_191919"/></visual>
+    <visual><geometry><mesh filename="meshes/link_1_2.stl"/></geometry><material name="c_b3b3b3"/></visual>
+    <visual><geometry><mesh filename="meshes/link_1_3.stl"/></geometry><material name="c_449648"/></visual>
+    <visual><geometry><mesh filename="meshes/link_1_4.stl"/></geometry><material name="c_f5f5f6"/></visual>
+    <visual><geometry><mesh filename="meshes/link_1_5.stl"/></geometry><material name="c_e8ad23"/></visual>
+    <visual><geometry><mesh filename="meshes/link_1_6.stl"/></geometry><material name="c_343434"/></visual>
+  </link>
+  <link name="link_2">
+    <inertial><origin xyz="-0.0486 -0.0021 0.1919"/><mass value="1.456"/>
+      <inertia ixx="9.280e-03" ixy="-7.719e-05" ixz="3.595e-04" iyy="1.104e-02" iyz="1.777e-04" izz="2.993e-03"/></inertial>
+    <visual><geometry><mesh filename="meshes/link_2_0.stl"/></geometry><material name="printed_shell"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_1.stl"/></geometry><material name="c_555759"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_2.stl"/></geometry><material name="c_d1d1d1"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_3.stl"/></geometry><material name="c_bdc6cc"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_4.stl"/></geometry><material name="c_e8ad23"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_5.stl"/></geometry><material name="c_c43527"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_6.stl"/></geometry><material name="c_f5f5f6"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_7.stl"/></geometry><material name="c_303b96"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_8.stl"/></geometry><material name="c_e8ad23"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_9.stl"/></geometry><material name="c_191919"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_10.stl"/></geometry><material name="c_b3b3b3"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_11.stl"/></geometry><material name="c_449648"/></visual>
+    <visual><geometry><mesh filename="meshes/link_2_12.stl"/></geometry><material name="c_343434"/></visual>
+  </link>
+  <link name="link_3">
+    <inertial><origin xyz="0.0213 -0.0015 0.0601"/><mass value="0.847"/>
+      <inertia ixx="1.424e-03" ixy="-1.609e-07" ixz="-5.045e-05" iyy="1.419e-03" iyz="1.047e-06" izz="5.135e-04"/></inertial>
+    <visual><geometry><mesh filename="meshes/link_3_0.stl"/></geometry><material name="printed_shell"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_1.stl"/></geometry><material name="c_555759"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_2.stl"/></geometry><material name="c_d1d1d1"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_3.stl"/></geometry><material name="c_bdc6cc"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_4.stl"/></geometry><material name="c_191919"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_5.stl"/></geometry><material name="c_449648"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_6.stl"/></geometry><material name="c_f5f5f6"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_7.stl"/></geometry><material name="c_e8ad23"/></visual>
+    <visual><geometry><mesh filename="meshes/link_3_8.stl"/></geometry><material name="c_343434"/></visual>
+  </link>
+  <link name="link_4">
+    <inertial><origin xyz="-0.0280 -0.0015 0.1752"/><mass value="0.892"/>
+      <inertia ixx="1.180e-03" ixy="-3.033e-05" ixz="1.325e-04" iyy="1.426e-03" iyz="2.071e-05" izz="8.498e-04"/></inertial>
+    <visual><geometry><mesh filename="meshes/link_4_0.stl"/></geometry><material name="printed_shell"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_1.stl"/></geometry><material name="c_555759"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_2.stl"/></geometry><material name="c_d1d1d1"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_3.stl"/></geometry><material name="c_bdc6cc"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_4.stl"/></geometry><material name="c_191919"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_5.stl"/></geometry><material name="c_449648"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_6.stl"/></geometry><material name="c_f5f5f6"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_7.stl"/></geometry><material name="c_e8ad23"/></visual>
+    <visual><geometry><mesh filename="meshes/link_4_8.stl"/></geometry><material name="c_343434"/></visual>
+  </link>
+  <link name="link_5">
+    <inertial><origin xyz="0.0204 -0.0016 0.0615"/><mass value="0.828"/>
+      <inertia ixx="1.349e-03" ixy="-1.532e-06" ixz="3.138e-06" iyy="1.306e-03" iyz="-7.212e-07" izz="4.696e-04"/></inertial>
+    <visual><geometry><mesh filename="meshes/link_5_0.stl"/></geometry><material name="printed_shell"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_1.stl"/></geometry><material name="c_555759"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_2.stl"/></geometry><material name="c_d1d1d1"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_3.stl"/></geometry><material name="c_bdc6cc"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_4.stl"/></geometry><material name="c_191919"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_5.stl"/></geometry><material name="c_449648"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_6.stl"/></geometry><material name="c_f5f5f6"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_7.stl"/></geometry><material name="c_e8ad23"/></visual>
+    <visual><geometry><mesh filename="meshes/link_5_8.stl"/></geometry><material name="c_343434"/></visual>
+  </link>
+  <link name="link_6">
+    <inertial><origin xyz="-0.0000 0.0000 0.1092"/><mass value="0.069"/>
+      <inertia ixx="1.700e-05" ixy="-9.714e-21" ixz="8.086e-16" iyy="1.700e-05" iyz="4.206e-20" izz="2.072e-05"/></inertial>
+    <visual><geometry><mesh filename="meshes/link_6_0.stl"/></geometry><material name="printed_shell"/></visual>
+  </link>
+  <link name="tool0"/>
+  <joint name="joint_1" type="revolute">
+    <parent link="base_link"/><child link="link_1"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="-2.96706" upper="2.96706" effort="3.2" velocity="1"/>
+  </joint>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1"/><child link="link_2"/>
+    <origin xyz="0 0 0.1683" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-1.57080" upper="1.57080" effort="10" velocity="1"/>
+  </joint>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2"/><child link="link_3"/>
+    <origin xyz="0 0 0.25" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-2.53073" upper="2.53073" effort="8.2" velocity="1"/>
+  </joint>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3"/><child link="link_4"/>
+    <origin xyz="0.0215 0 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="-3.05433" upper="3.05433" effort="4.2" velocity="1"/>
+  </joint>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4"/><child link="link_5"/>
+    <origin xyz="0 0 0.1915" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-1.91986" upper="1.57080" effort="4.2" velocity="1"/>
+  </joint>
+  <joint name="joint_6" type="continuous">
+    <parent link="link_5"/><child link="link_6"/>
+    <origin xyz="0.0195 0 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit effort="4.2" velocity="1"/>
+  </joint>
+  <joint name="tool0_fixed" type="fixed"><parent link="link_6"/><child link="tool0"/><origin xyz="0 0 0.1256" rpy="0 0 0"/></joint>
+</robot>

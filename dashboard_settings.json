@@ -1,0 +1,107 @@
+{
+  "joints": [
+    {
+      "name": "Base rotation",
+      "ratio": 10.0,
+      "limits": [
+        -170.0,
+        170.0
+      ],
+      "inverted": false,
+      "run_a": 1.4,
+      "hold_a": 1.4,
+      "speed": 30.0,
+      "accel": 200.0,
+      "max_nm": 3.2
+    },
+    {
+      "name": "Shoulder pitch",
+      "ratio": 50.0,
+      "limits": [
+        -90.0,
+        90.0
+      ],
+      "inverted": false,
+      "run_a": 1.4,
+      "hold_a": 1.4,
+      "speed": 30.0,
+      "accel": 200.0,
+      "max_nm": 10.0
+    },
+    {
+      "name": "Elbow pitch",
+      "ratio": 50.0,
+      "limits": [
+        -145.0,
+        145.0
+      ],
+      "inverted": false,
+      "run_a": 1.4,
+      "hold_a": 1.4,
+      "speed": 30.0,
+      "accel": 200.0,
+      "max_nm": 8.2
+    },
+    {
+      "name": "Forearm roll",
+      "ratio": 25.0,
+      "limits": [
+        -175.0,
+        175.0
+      ],
+      "inverted": false,
+      "run_a": 1.4,
+      "hold_a": 1.4,
+      "speed": 30.0,
+      "accel": 200.0,
+      "max_nm": 4.2
+    },
+    {
+      "name": "Wrist pitch",
+      "ratio": 25.0,
+      "limits": [
+        -110.0,
+        90.0
+      ],
+      "inverted": false,
+      "run_a": 1.4,
+      "hold_a": 1.4,
+      "speed": 30.0,
+      "accel": 200.0,
+      "max_nm": 4.2
+    },
+    {
+      "name": "Wrist roll",
+      "ratio": 25.0,
+      "limits": null,
+      "inverted": false,
+      "run_a": 1.4,
+      "hold_a": 1.4,
+      "speed": 30.0,
+      "accel": 200.0,
+      "max_nm": 4.2
+    }
+  ],
+  "lift": {
+    "node": 2,
+    "ratio": 25.0,
+    "mass_kg": 1.0,
+    "lever_mm": 150.0,
+    "lever_nm": 0.05,
+    "sweep_deg": 110.0,
+    "speed": 20.0,
+    "accel": 60.0,
+    "run_a": 1.4,
+    "hold_a": 1.4,
+    "lifts": 3,
+    "hold_s": 1.0,
+    "up_negative": false,
+    "stall_stop": false,
+    "sgt": 10
+  },
+  "check_limits": true,
+  "payload_kg": 0.75,
+  "payload_mm": 20.0,
+  "urdf": null,
+  "device": "Simulator"
+}

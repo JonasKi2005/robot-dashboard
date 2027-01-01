@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["joint_lib", "usb_lib", "dashboard"]
+default-members = ["dashboard"]
+
+[workspace.dependencies]
+nusb = { version = "0.2.9", features = ["tokio"] }
+tokio = { version = "1", features = ["io-util", "macros", "rt", "sync", "time"] }
+
+# The 3D view and the STL files are slow without optimisation, even in debug builds.
+[profile.dev]
+opt-level = 1
+[profile.dev.package."*"]
+opt-level = 2

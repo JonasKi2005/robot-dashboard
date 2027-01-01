@@ -1,0 +1,11 @@
+[package]
+name = "usb_lib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nusb = { workspace = true }
+tokio = { workspace = true }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
